@@ -1,0 +1,150 @@
+{
+  "navigation": {
+    "goto_line": {
+      "keys": "Ctrl+G",
+      "description": "특정 줄로 이동"
+    },
+    "goto_declaration": {
+      "keys": "Ctrl+B",
+      "description": "선언부로 이동"
+    },
+    "goto_implementation": {
+      "keys": "Ctrl+Alt+B",
+      "description": "구현부로 이동"
+    },
+    "back": {
+      "keys": "Ctrl+Alt+Left",
+      "description": "이전 위치로 돌아가기"
+    },
+    "forward": {
+      "keys": "Ctrl+Alt+Right",
+      "description": "다음 위치로 이동"
+    },
+    "next_method": {
+      "keys": "Alt+Down",
+      "description": "다음 메소드로 이동"
+    },
+    "previous_method": {
+      "keys": "Alt+Up",
+      "description": "이전 메소드로 이동"
+    }
+  },
+  "editing": {
+    "duplicate_line": {
+      "keys": "Ctrl+D",
+      "description": "현재 줄 복제"
+    },
+    "delete_line": {
+      "keys": "Ctrl+Y",
+      "description": "현재 줄 삭제"
+    },
+    "move_line_up": {
+      "keys": "Ctrl+Shift+Up",
+      "description": "줄을 위로 이동"
+    },
+    "move_line_down": {
+      "keys": "Ctrl+Shift+Down",
+      "description": "줄을 아래로 이동"
+    },
+    "comment_line": {
+      "keys": "Ctrl+/",
+      "description": "줄 주석 처리"
+    },
+    "comment_block": {
+      "keys": "Ctrl+Shift+/",
+      "description": "블록 주석 처리"
+    },
+    "auto_indent": {
+      "keys": "Ctrl+Alt+I",
+      "description": "자동 들여쓰기"
+    },
+    "reformat_code": {
+      "keys": "Ctrl+Alt+L",
+      "description": "코드 서식 재정렬"
+    },
+    "optimize_imports": {
+      "keys": "Ctrl+Alt+O",
+      "description": "Import 최적화"
+    }
+  },
+  "search": {
+    "find": {
+      "keys": "Ctrl+F",
+      "description": "찾기"
+    },
+    "replace": {
+      "keys": "Ctrl+R",
+      "description": "바꾸기"
+    },
+    "find_in_path": {
+      "keys": "Ctrl+Shift+F",
+      "description": "경로에서 찾기"
+    },
+    "replace_in_path": {
+      "keys": "Ctrl+Shift+R",
+      "description": "경로에서 바꾸기"
+    },
+    "search_everywhere": {
+      "keys": "Shift Shift",
+      "description": "전체 검색"
+    },
+    "find_usages": {
+      "keys": "Alt+F7",
+      "description": "사용처 찾기"
+    }
+  },
+  "refactor": {
+    "rename": {
+      "keys": "Shift+F6",
+      "description": "이름 변경"
+    },
+    "extract_method": {
+      "keys": "Ctrl+Alt+M",
+      "description": "메소드 추출"
+    },
+    "extract_variable": {
+      "keys": "Ctrl+Alt+V",
+      "description": "변수 추출"
+    },
+    "inline": {
+      "keys": "Ctrl+Alt+N",
+      "description": "인라인 처리"
+    }
+  },
+  "run": {
+    "run": {
+      "keys": "Shift+F10",
+      "description": "실행"
+    },
+    "debug": {
+      "keys": "Shift+F9",
+      "description": "디버그"
+    },
+    "run_context": {
+      "keys": "Ctrl+Shift+F10",
+      "description": "컨텍스트에서 실행"
+    },
+    "stop": {
+      "keys": "Ctrl+F2",
+      "description": "중지"
+    }
+  },
+  "file": {
+    "save_all": {
+      "keys": "Ctrl+S",
+      "description": "모두 저장"
+    },
+    "new_file": {
+      "keys": "Ctrl+Alt+Insert",
+      "description": "새 파일"
+    },
+    "recent_files": {
+      "keys": "Ctrl+E",
+      "description": "최근 파일"
+    },
+    "close_tab": {
+      "keys": "Ctrl+F4",
+      "description": "탭 닫기"
+    }
+  }
+}

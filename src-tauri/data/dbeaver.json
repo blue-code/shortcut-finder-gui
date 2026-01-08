@@ -1,0 +1,102 @@
+{
+  "navigation": {
+    "goto_line": {
+      "keys": "Ctrl+L",
+      "description": "특정 줄로 이동"
+    },
+    "next_tab": {
+      "keys": "Ctrl+Tab",
+      "description": "다음 탭"
+    },
+    "previous_tab": {
+      "keys": "Ctrl+Shift+Tab",
+      "description": "이전 탭"
+    }
+  },
+  "editing": {
+    "duplicate_line": {
+      "keys": "Ctrl+Alt+Down",
+      "description": "현재 줄 복제"
+    },
+    "delete_line": {
+      "keys": "Ctrl+D",
+      "description": "현재 줄 삭제"
+    },
+    "comment_line": {
+      "keys": "Ctrl+/",
+      "description": "줄 주석 처리"
+    },
+    "comment_block": {
+      "keys": "Ctrl+Shift+/",
+      "description": "블록 주석 처리"
+    },
+    "format_sql": {
+      "keys": "Ctrl+Shift+F",
+      "description": "SQL 포맷"
+    },
+    "uppercase": {
+      "keys": "Ctrl+Shift+X",
+      "description": "대문자로 변환"
+    },
+    "lowercase": {
+      "keys": "Ctrl+Shift+Y",
+      "description": "소문자로 변환"
+    }
+  },
+  "search": {
+    "find": {
+      "keys": "Ctrl+F",
+      "description": "찾기"
+    },
+    "replace": {
+      "keys": "Ctrl+H",
+      "description": "바꾸기"
+    },
+    "find_next": {
+      "keys": "F3",
+      "description": "다음 찾기"
+    }
+  },
+  "sql": {
+    "execute_statement": {
+      "keys": "Ctrl+Enter",
+      "description": "현재 SQL 문 실행"
+    },
+    "execute_script": {
+      "keys": "Ctrl+Alt+X",
+      "description": "전체 스크립트 실행"
+    },
+    "explain_plan": {
+      "keys": "Ctrl+Shift+E",
+      "description": "실행 계획 보기"
+    },
+    "open_new_sql_editor": {
+      "keys": "Ctrl+]",
+      "description": "새 SQL 에디터 열기"
+    }
+  },
+  "database": {
+    "refresh": {
+      "keys": "F5",
+      "description": "새로고침"
+    },
+    "commit": {
+      "keys": "Ctrl+Alt+End",
+      "description": "트랜잭션 커밋"
+    },
+    "rollback": {
+      "keys": "Ctrl+Alt+Home",
+      "description": "트랜잭션 롤백"
+    }
+  },
+  "file": {
+    "save": {
+      "keys": "Ctrl+S",
+      "description": "저장"
+    },
+    "close": {
+      "keys": "Ctrl+W",
+      "description": "파일 닫기"
+    }
+  }
+}

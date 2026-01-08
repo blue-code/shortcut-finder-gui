@@ -1,0 +1,90 @@
+{
+  "navigation": {
+    "goto_line": {
+      "keys": "Ctrl+G",
+      "description": "특정 줄로 이동"
+    },
+    "next_tab": {
+      "keys": "Ctrl+Tab",
+      "description": "다음 탭으로 이동"
+    },
+    "previous_tab": {
+      "keys": "Ctrl+Shift+Tab",
+      "description": "이전 탭으로 이동"
+    }
+  },
+  "editing": {
+    "duplicate_line": {
+      "keys": "Ctrl+D",
+      "description": "현재 줄 복제"
+    },
+    "delete_line": {
+      "keys": "Ctrl+L",
+      "description": "현재 줄 삭제"
+    },
+    "move_line_up": {
+      "keys": "Ctrl+Shift+Up",
+      "description": "줄을 위로 이동"
+    },
+    "move_line_down": {
+      "keys": "Ctrl+Shift+Down",
+      "description": "줄을 아래로 이동"
+    },
+    "comment_toggle": {
+      "keys": "Ctrl+Q",
+      "description": "주석 토글"
+    },
+    "uppercase": {
+      "keys": "Ctrl+Shift+U",
+      "description": "대문자로 변환"
+    },
+    "lowercase": {
+      "keys": "Ctrl+U",
+      "description": "소문자로 변환"
+    }
+  },
+  "search": {
+    "find": {
+      "keys": "Ctrl+F",
+      "description": "찾기"
+    },
+    "replace": {
+      "keys": "Ctrl+H",
+      "description": "바꾸기"
+    },
+    "find_in_files": {
+      "keys": "Ctrl+Shift+F",
+      "description": "파일에서 찾기"
+    },
+    "find_next": {
+      "keys": "F3",
+      "description": "다음 찾기"
+    },
+    "find_previous": {
+      "keys": "Shift+F3",
+      "description": "이전 찾기"
+    }
+  },
+  "file": {
+    "new": {
+      "keys": "Ctrl+N",
+      "description": "새 파일"
+    },
+    "open": {
+      "keys": "Ctrl+O",
+      "description": "파일 열기"
+    },
+    "save": {
+      "keys": "Ctrl+S",
+      "description": "저장"
+    },
+    "save_as": {
+      "keys": "Ctrl+Alt+S",
+      "description": "다른 이름으로 저장"
+    },
+    "close": {
+      "keys": "Ctrl+W",
+      "description": "파일 닫기"
+    }
+  }
+}

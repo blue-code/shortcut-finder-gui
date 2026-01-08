@@ -1,0 +1,118 @@
+{
+  "navigation": {
+    "move_up": {
+      "keys": "k",
+      "description": "커서를 위로 이동"
+    },
+    "move_down": {
+      "keys": "j",
+      "description": "커서를 아래로 이동"
+    },
+    "move_left": {
+      "keys": "h",
+      "description": "커서를 왼쪽으로 이동"
+    },
+    "move_right": {
+      "keys": "l",
+      "description": "커서를 오른쪽으로 이동"
+    },
+    "move_to_line_start": {
+      "keys": "0",
+      "description": "줄의 시작으로 이동"
+    },
+    "move_to_line_end": {
+      "keys": "$",
+      "description": "줄의 끝으로 이동"
+    },
+    "goto_line": {
+      "keys": ":{number}",
+      "description": "특정 줄로 이동"
+    },
+    "page_down": {
+      "keys": "Ctrl+F",
+      "description": "한 페이지 아래로 스크롤"
+    },
+    "page_up": {
+      "keys": "Ctrl+B",
+      "description": "한 페이지 위로 스크롤"
+    }
+  },
+  "editing": {
+    "delete_line": {
+      "keys": "dd",
+      "description": "현재 줄 삭제"
+    },
+    "delete_char": {
+      "keys": "x",
+      "description": "현재 문자 삭제"
+    },
+    "copy_line": {
+      "keys": "yy",
+      "description": "현재 줄 복사"
+    },
+    "paste": {
+      "keys": "p",
+      "description": "붙여넣기"
+    },
+    "undo": {
+      "keys": "u",
+      "description": "실행 취소"
+    },
+    "redo": {
+      "keys": "Ctrl+R",
+      "description": "다시 실행"
+    },
+    "insert_mode": {
+      "keys": "i",
+      "description": "삽입 모드 진입"
+    },
+    "append_mode": {
+      "keys": "a",
+      "description": "추가 모드 진입"
+    },
+    "new_line_below": {
+      "keys": "o",
+      "description": "아래에 새 줄 추가"
+    },
+    "new_line_above": {
+      "keys": "O",
+      "description": "위에 새 줄 추가"
+    }
+  },
+  "search": {
+    "search_forward": {
+      "keys": "/{pattern}",
+      "description": "앞으로 검색"
+    },
+    "search_backward": {
+      "keys": "?{pattern}",
+      "description": "뒤로 검색"
+    },
+    "next_match": {
+      "keys": "n",
+      "description": "다음 검색 결과로 이동"
+    },
+    "previous_match": {
+      "keys": "N",
+      "description": "이전 검색 결과로 이동"
+    }
+  },
+  "file": {
+    "save": {
+      "keys": ":w",
+      "description": "파일 저장"
+    },
+    "quit": {
+      "keys": ":q",
+      "description": "종료"
+    },
+    "save_and_quit": {
+      "keys": ":wq",
+      "description": "저장하고 종료"
+    },
+    "force_quit": {
+      "keys": ":q!",
+      "description": "저장하지 않고 강제 종료"
+    }
+  }
+}

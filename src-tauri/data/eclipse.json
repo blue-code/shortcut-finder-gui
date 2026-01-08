@@ -1,0 +1,110 @@
+{
+  "navigation": {
+    "goto_line": {
+      "keys": "Ctrl+L",
+      "description": "특정 줄로 이동"
+    },
+    "open_resource": {
+      "keys": "Ctrl+Shift+R",
+      "description": "리소스 열기"
+    },
+    "open_type": {
+      "keys": "Ctrl+Shift+T",
+      "description": "타입 열기"
+    },
+    "back": {
+      "keys": "Alt+Left",
+      "description": "이전 위치로 이동"
+    },
+    "forward": {
+      "keys": "Alt+Right",
+      "description": "다음 위치로 이동"
+    }
+  },
+  "editing": {
+    "duplicate_line": {
+      "keys": "Ctrl+Alt+Down",
+      "description": "현재 줄 복제"
+    },
+    "delete_line": {
+      "keys": "Ctrl+D",
+      "description": "현재 줄 삭제"
+    },
+    "move_line_up": {
+      "keys": "Alt+Up",
+      "description": "줄을 위로 이동"
+    },
+    "move_line_down": {
+      "keys": "Alt+Down",
+      "description": "줄을 아래로 이동"
+    },
+    "comment_line": {
+      "keys": "Ctrl+/",
+      "description": "줄 주석 처리"
+    },
+    "comment_block": {
+      "keys": "Ctrl+Shift+/",
+      "description": "블록 주석 처리"
+    },
+    "format": {
+      "keys": "Ctrl+Shift+F",
+      "description": "코드 포맷"
+    },
+    "organize_imports": {
+      "keys": "Ctrl+Shift+O",
+      "description": "Import 정리"
+    }
+  },
+  "search": {
+    "find": {
+      "keys": "Ctrl+F",
+      "description": "찾기"
+    },
+    "file_search": {
+      "keys": "Ctrl+H",
+      "description": "파일 검색"
+    },
+    "quick_search": {
+      "keys": "Ctrl+K",
+      "description": "빠른 검색"
+    }
+  },
+  "refactor": {
+    "rename": {
+      "keys": "Alt+Shift+R",
+      "description": "이름 변경"
+    },
+    "extract_method": {
+      "keys": "Alt+Shift+M",
+      "description": "메소드 추출"
+    },
+    "extract_variable": {
+      "keys": "Alt+Shift+L",
+      "description": "변수 추출"
+    }
+  },
+  "run": {
+    "run": {
+      "keys": "Ctrl+F11",
+      "description": "실행"
+    },
+    "debug": {
+      "keys": "F11",
+      "description": "디버그"
+    }
+  },
+  "file": {
+    "save": {
+      "keys": "Ctrl+S",
+      "description": "저장"
+    },
+    "save_all": {
+      "keys": "Ctrl+Shift+S",
+      "description": "모두 저장"
+    },
+    "close": {
+      "keys": "Ctrl+W",
+      "description": "파일 닫기"
+    }
+  }
+}

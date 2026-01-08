@@ -1,0 +1,20 @@
+[package]
+name = "shortcut-finder"
+version = "0.1.0"
+description = "에디터/IDE 단축키 검색 및 비교 도구"
+authors = ["Shortcut Finder Team"]
+license = ""
+repository = ""
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+tauri = { version = "1.5", features = ["shell-open"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
